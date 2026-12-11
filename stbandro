@@ -143,7 +143,7 @@ https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=eab667a8f7f14ff7bf00d790314a10f0:1d6693bc942f036053fc1c3c3b3b5032 
 #EXTINF:-1 tvg-id="tvOne.id@SD" tvg-url="tvg-url="https://bit.ly/IndonesiaEpg" tvg-name="TVOne" tvg-logo="https://images.indihometv.com/assets/88_TVONE_2025_03_17_14_49_56.png" group-title="NASIONAL ", TVOne
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/f3df48faafaf4198a65b9763140fce30/index.mpd
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
 
 
 #EXTINF:-1 tvg-id="TVRI.id@SD" tvg-url="tvg-url="https://bit.ly/IndonesiaEpg" group-title="NASIONAL " tvg-id="TVRINasional.id" tvg-logo="https://images.indihometv.com/assets/88_TVRI_2025_03_17_14_57_26.png",TVRI Nasional
@@ -174,7 +174,7 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/77641c37b4834a9db823ec5137774973/in
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=730bf9b6641f4ca597fd0d2903ffc574:293446fd53697862b165984b860fd7b0
 #EXTINF:-1 tvg-id="TV9Nusantara.id@SD" tvg-name="" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/88_TV9_2025_03_17_15_01_34.png" group-title="NASIONAL ", TV9 NUSANTARA
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9688c51b534d4165bf4b0b328e53b980/index.mpd
+https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 
 ==========KIDZ==========
 
